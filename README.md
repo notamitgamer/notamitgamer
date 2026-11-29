@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Modify CDN link description in README](https://github.com/notamitgamer/notamitgamer/commit/807578230f6c0222d57a06848e2fde886d7cdf17) in [notamitgamer/notamitgamer](https://github.com/notamitgamer/notamitgamer)
-- [Merge pull request #916 from Ekteder/patch-4](https://github.com/free-domains/is-a.bot/commit/641dc89003a02d45e2973257db12498d7888b225) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #915 from GenzSaif/add-saif-domain](https://github.com/free-domains/is-a.bot/commit/2fac4545b3a08576e93977c8f883ed0244bd6b09) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Apply batched suggestions from code review](https://github.com/free-domains/is-a.bot/commit/fe8bb204454c7d74a1127bfc6c2a24fcaf65c47a) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #914 from asaifsojib/patch-5](https://github.com/free-domains/is-a.bot/commit/ad8a4a4ebdeed58dadc4b837f9991fe48fb0edc5) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #944 from UPHE16/main](https://github.com/free-domains/is-a.bot/commit/3e37ee22c66de50aeca3ee8bbee27965a1fbe09c) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Clean up formatting in deepseek.json](https://github.com/free-domains/is-a.bot/commit/dffaabc04a7cb0f8a0cab47ca656b90f802179fd) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #940 from doodbleboi/main](https://github.com/free-domains/is-a.bot/commit/3fa36535299aa6578c71c0fb7bd3765c8001f004) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #939 from Ee123488/patch-1](https://github.com/free-domains/is-a.bot/commit/f337a9ffdd80d337daebc39c99e3c3190fbcff0e) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #938 from shubhransh-gupta/register-0xnull-domain](https://github.com/free-domains/is-a.bot/commit/50d6c1fefe6b73b27adf0b935a6f2e0ab7c6b5f7) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
