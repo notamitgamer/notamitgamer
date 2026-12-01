@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #63482 from asaifsojib/add-www-abdullahsaif](https://github.com/is-a-dev/register/commit/6722984b9dde4c89ff428c62481a0b6f3a040d23) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #63482 from asaifsojib/add-www-abdullahsaif](https://github.com/MeghPatel-007/register/commit/6722984b9dde4c89ff428c62481a0b6f3a040d23) in [MeghPatel-007/register](https://github.com/MeghPatel-007/register)
-- [Merge pull request #63480 from MounirGuizani91/main](https://github.com/is-a-dev/register/commit/8448f124e07e3aecf3d2a92072304e59ef9a5e7b) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #63480 from MounirGuizani91/main](https://github.com/MeghPatel-007/register/commit/8448f124e07e3aecf3d2a92072304e59ef9a5e7b) in [MeghPatel-007/register](https://github.com/MeghPatel-007/register)
-- [Merge pull request #63479 from andominh2202/main](https://github.com/is-a-dev/register/commit/c13e5612c9070e5a202cf88332313dc4fede604a) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #76 from notamitgamer/noir-pink-theme](https://github.com/notamitgamer/cdnV2/commit/d262ea5d543c9e4496cc1661a76b83046982da0e) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #944 from UPHE16/main](https://github.com/free-domains/is-a.bot/commit/3e37ee22c66de50aeca3ee8bbee27965a1fbe09c) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Clean up formatting in deepseek.json](https://github.com/free-domains/is-a.bot/commit/dffaabc04a7cb0f8a0cab47ca656b90f802179fd) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #940 from doodbleboi/main](https://github.com/free-domains/is-a.bot/commit/3fa36535299aa6578c71c0fb7bd3765c8001f004) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #939 from Ee123488/patch-1](https://github.com/free-domains/is-a.bot/commit/f337a9ffdd80d337daebc39c99e3c3190fbcff0e) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
