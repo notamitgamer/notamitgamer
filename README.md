@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #76 from notamitgamer/noir-pink-theme](https://github.com/notamitgamer/cdnV2/commit/d262ea5d543c9e4496cc1661a76b83046982da0e) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #944 from UPHE16/main](https://github.com/free-domains/is-a.bot/commit/3e37ee22c66de50aeca3ee8bbee27965a1fbe09c) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Clean up formatting in deepseek.json](https://github.com/free-domains/is-a.bot/commit/dffaabc04a7cb0f8a0cab47ca656b90f802179fd) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #940 from doodbleboi/main](https://github.com/free-domains/is-a.bot/commit/3fa36535299aa6578c71c0fb7bd3765c8001f004) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #939 from Ee123488/patch-1](https://github.com/free-domains/is-a.bot/commit/f337a9ffdd80d337daebc39c99e3c3190fbcff0e) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [chore: set D1 database id](https://github.com/notamitgamer/actions/commit/d14505df48419cb7fabd2576663bc38d7d7f0a6e) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #1 from notamitgamer/build/dashboard](https://github.com/notamitgamer/actions/commit/0c9b416c1ac80bf154e64aa98755262e7cbae01d) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Update link to Semester 3 in documentation](https://github.com/notamitgamer/bsc/commit/89182281ec363caf90131b6bededf3e531ae335a) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
+- [Merge pull request #165 from notamitgamer/noir-pink-theme](https://github.com/notamitgamer/bsc/commit/e8efba600c757fab590ac12bca10f554dc6c3a42) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
+- [Update semester status in config.mts](https://github.com/notamitgamer/bsc/commit/67b164c6ebbcfdc0da73fb2b52beac48474d3cf0) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
 <!-- END_RECENT_COMMITS -->
 
 ---
