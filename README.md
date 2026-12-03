@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [chore: set D1 database id](https://github.com/notamitgamer/actions/commit/d14505df48419cb7fabd2576663bc38d7d7f0a6e) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #1 from notamitgamer/build/dashboard](https://github.com/notamitgamer/actions/commit/0c9b416c1ac80bf154e64aa98755262e7cbae01d) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Update link to Semester 3 in documentation](https://github.com/notamitgamer/bsc/commit/89182281ec363caf90131b6bededf3e531ae335a) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
-- [Merge pull request #165 from notamitgamer/noir-pink-theme](https://github.com/notamitgamer/bsc/commit/e8efba600c757fab590ac12bca10f554dc6c3a42) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
-- [Update semester status in config.mts](https://github.com/notamitgamer/bsc/commit/67b164c6ebbcfdc0da73fb2b52beac48474d3cf0) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
+- [Merge pull request #5 from notamitgamer/fix/remove-tab-anim](https://github.com/notamitgamer/actions/commit/26796452935ab92bec677105c0411596048504de) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #4 from notamitgamer/feat/dispatch-tabanim](https://github.com/notamitgamer/actions/commit/d063396afbdb22aa3ab6fbe4f06163dcd9dd11bd) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #3 from notamitgamer/feat/ui-polish](https://github.com/notamitgamer/actions/commit/ac39e1169b01e3473aa5831972481059d9b2f062) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #2 from notamitgamer/feat/readonly-ui](https://github.com/notamitgamer/actions/commit/5d9ade99f6305a0fe3adb839403af6c7dfca7701) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Add new Linux distributions to the list](https://github.com/wdhdev/free-for-life/commit/07ff0311c4f75c5090f3b3b7e8bf0adf4240882a) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 <!-- END_RECENT_COMMITS -->
 
 ---
