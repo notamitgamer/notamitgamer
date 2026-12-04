@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
+- [Merge pull request #167 from notamitgamer/ui/noto-sans-font](https://github.com/notamitgamer/bsc/commit/80a963b8862282e6c3f7fb87eeef3779abf1d55c) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
 - [Merge pull request #11 from notamitgamer/fix/archive-clear-errors](https://github.com/notamitgamer/actions/commit/b333e8f67c77c97cf11ca2dd7ff91ff99a43853a) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
 - [Merge pull request #10 from notamitgamer/polish/logo-bolt](https://github.com/notamitgamer/actions/commit/d424dbfc51e6509f9c7752257aa0bb372dac5ce6) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
 - [Merge pull request #9 from notamitgamer/feat/cron-words](https://github.com/notamitgamer/actions/commit/800b7692c3b0690ed745048b5701afc293399c22) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
 - [Merge pull request #8 from notamitgamer/feat/schedules-tab](https://github.com/notamitgamer/actions/commit/83e91a20146cac709c15afdaac5bcb8c0c131d2d) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #7 from notamitgamer/feat/schedules](https://github.com/notamitgamer/actions/commit/79542d2823b645df0be716c6c30372065e50a59c) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
 <!-- END_RECENT_COMMITS -->
 
 ---
