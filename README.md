@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #5 from notamitgamer/fix/remove-tab-anim](https://github.com/notamitgamer/actions/commit/26796452935ab92bec677105c0411596048504de) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #4 from notamitgamer/feat/dispatch-tabanim](https://github.com/notamitgamer/actions/commit/d063396afbdb22aa3ab6fbe4f06163dcd9dd11bd) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #3 from notamitgamer/feat/ui-polish](https://github.com/notamitgamer/actions/commit/ac39e1169b01e3473aa5831972481059d9b2f062) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #2 from notamitgamer/feat/readonly-ui](https://github.com/notamitgamer/actions/commit/5d9ade99f6305a0fe3adb839403af6c7dfca7701) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Add new Linux distributions to the list](https://github.com/wdhdev/free-for-life/commit/07ff0311c4f75c5090f3b3b7e8bf0adf4240882a) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #9 from notamitgamer/feat/cron-words](https://github.com/notamitgamer/actions/commit/800b7692c3b0690ed745048b5701afc293399c22) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #8 from notamitgamer/feat/schedules-tab](https://github.com/notamitgamer/actions/commit/83e91a20146cac709c15afdaac5bcb8c0c131d2d) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #7 from notamitgamer/feat/schedules](https://github.com/notamitgamer/actions/commit/79542d2823b645df0be716c6c30372065e50a59c) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #6 from notamitgamer/feat/animated-tab-icons](https://github.com/notamitgamer/actions/commit/7e5249c4e54225fedce36cfa6f781e231b1cd96f) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #959 from doodbleboi/patch-1](https://github.com/free-domains/is-a.bot/commit/a7833a39dd7c3f8aef8bf5daf56a5c6fabd9955a) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
