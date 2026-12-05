@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #168 from notamitgamer/fix/hero-button-centering](https://github.com/notamitgamer/bsc/commit/ce3105d0f7b9759ac92ea863225577d470c72730) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
-- [Merge pull request #167 from notamitgamer/ui/noto-sans-font](https://github.com/notamitgamer/bsc/commit/80a963b8862282e6c3f7fb87eeef3779abf1d55c) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
-- [Merge pull request #11 from notamitgamer/fix/archive-clear-errors](https://github.com/notamitgamer/actions/commit/b333e8f67c77c97cf11ca2dd7ff91ff99a43853a) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #10 from notamitgamer/polish/logo-bolt](https://github.com/notamitgamer/actions/commit/d424dbfc51e6509f9c7752257aa0bb372dac5ce6) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
-- [Merge pull request #9 from notamitgamer/feat/cron-words](https://github.com/notamitgamer/actions/commit/800b7692c3b0690ed745048b5701afc293399c22) in [notamitgamer/actions](https://github.com/notamitgamer/actions)
+- [Merge pull request #64043 from eyasaanouni05-cpu/main](https://github.com/is-a-dev/register/commit/28cbf7960da474a9fc0801fcc06a6cc65052f9a7) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64042 from feiyuan14-ux/patch-1](https://github.com/is-a-dev/register/commit/ae39c4b0eb2e221f0e05f6efb3d2ecb232a0303a) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64041 from ExcelDsigN-tech/main](https://github.com/is-a-dev/register/commit/b184576beda6d9d4252dd1e0e45aec35b1e7dfcf) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64038 from blacknwhite-beep/main](https://github.com/is-a-dev/register/commit/2049a211e5ed3fd0e3f6ab5b878e723cf66311df) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64035 from codewithhanzlah/main](https://github.com/is-a-dev/register/commit/7ba94ac21814256b1810d6e6a1faf8ef81308612) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
