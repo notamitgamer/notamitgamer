@@ -2,7 +2,7 @@ name: Auto-Update Recent Commits
 
 on:
   schedule:
-    - cron: '0 */1 * * *'   # every hour
+    - cron: '23 * * * *'      # hourly, off the top of the hour (GitHub delays :00 runs)
   workflow_dispatch:
 
 jobs:
