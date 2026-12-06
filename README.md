@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64043 from eyasaanouni05-cpu/main](https://github.com/is-a-dev/register/commit/28cbf7960da474a9fc0801fcc06a6cc65052f9a7) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64042 from feiyuan14-ux/patch-1](https://github.com/is-a-dev/register/commit/ae39c4b0eb2e221f0e05f6efb3d2ecb232a0303a) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64041 from ExcelDsigN-tech/main](https://github.com/is-a-dev/register/commit/b184576beda6d9d4252dd1e0e45aec35b1e7dfcf) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64038 from blacknwhite-beep/main](https://github.com/is-a-dev/register/commit/2049a211e5ed3fd0e3f6ab5b878e723cf66311df) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64035 from codewithhanzlah/main](https://github.com/is-a-dev/register/commit/7ba94ac21814256b1810d6e6a1faf8ef81308612) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64093 from atharva-kumbhar/main](https://github.com/is-a-dev/register/commit/853482fab3529139ffec2875a8111351991ce4d5) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64088 from tsuihai/main](https://github.com/is-a-dev/register/commit/d8438d70d0a285af199ee36c2edf19f05b0eba54) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64087 from DzukoEfim/youjiki-to-domain-and-acm](https://github.com/is-a-dev/register/commit/0cc29a87caaa2c108d30da9f5821385bdab4982c) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64084 from vyrn-dev/patch-2](https://github.com/is-a-dev/register/commit/0078b7a40064db5faeabacb9a61f59e4a906e397) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64083 from jagostreet20/main](https://github.com/is-a-dev/register/commit/aec97d46fb161be1c0588109f2e80cfa8fb9b30a) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
