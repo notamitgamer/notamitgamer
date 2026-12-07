@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64093 from atharva-kumbhar/main](https://github.com/is-a-dev/register/commit/853482fab3529139ffec2875a8111351991ce4d5) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64088 from tsuihai/main](https://github.com/is-a-dev/register/commit/d8438d70d0a285af199ee36c2edf19f05b0eba54) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64087 from DzukoEfim/youjiki-to-domain-and-acm](https://github.com/is-a-dev/register/commit/0cc29a87caaa2c108d30da9f5821385bdab4982c) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64084 from vyrn-dev/patch-2](https://github.com/is-a-dev/register/commit/0078b7a40064db5faeabacb9a61f59e4a906e397) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64083 from jagostreet20/main](https://github.com/is-a-dev/register/commit/aec97d46fb161be1c0588109f2e80cfa8fb9b30a) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64218 from AdityaPrMishra/main](https://github.com/is-a-dev/register/commit/99b99c0101765cee5d241de0b7556eeb6acd1362) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64215 from emirhandemirden/main](https://github.com/is-a-dev/register/commit/e6e7475823985bef055352d3ae5dd41c12d00aee) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64214 from asifkhan-io/main](https://github.com/is-a-dev/register/commit/506dea8c66a78ac668c7117e9d60dfec948e89c0) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64212 from sreekrishnanTI/main](https://github.com/is-a-dev/register/commit/4cfa7cc9a5ada8376d0d97440411b81ed7f4e33b) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64211 from rajeshbakshi24/main](https://github.com/is-a-dev/register/commit/b18e8bb4ced696a38cef796403c74ac62c68e7f4) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
