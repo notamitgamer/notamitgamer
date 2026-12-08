@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64218 from AdityaPrMishra/main](https://github.com/is-a-dev/register/commit/99b99c0101765cee5d241de0b7556eeb6acd1362) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64215 from emirhandemirden/main](https://github.com/is-a-dev/register/commit/e6e7475823985bef055352d3ae5dd41c12d00aee) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64214 from asifkhan-io/main](https://github.com/is-a-dev/register/commit/506dea8c66a78ac668c7117e9d60dfec948e89c0) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64212 from sreekrishnanTI/main](https://github.com/is-a-dev/register/commit/4cfa7cc9a5ada8376d0d97440411b81ed7f4e33b) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64211 from rajeshbakshi24/main](https://github.com/is-a-dev/register/commit/b18e8bb4ced696a38cef796403c74ac62c68e7f4) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64269 from Abhay557/main](https://github.com/is-a-dev/register/commit/9ce17ae467d8bbb95ed7c8e8a160c7b73cfb0bf4) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64269 from Abhay557/main](https://github.com/doughmination/register/commit/9ce17ae467d8bbb95ed7c8e8a160c7b73cfb0bf4) in [doughmination/register](https://github.com/doughmination/register)
+- [Merge pull request #64309 from sherifuuu16-spec/main](https://github.com/is-a-dev/register/commit/7a56c4f0457756ab10204f94696b8359365e370d) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64309 from sherifuuu16-spec/main](https://github.com/doughmination/register/commit/7a56c4f0457756ab10204f94696b8359365e370d) in [doughmination/register](https://github.com/doughmination/register)
+- [Apply suggestion from @notamitgamer](https://github.com/is-a-dev/register/commit/d6beb6945ad1d8bc0586dc05d648da69cc4268b4) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
