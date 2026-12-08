@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64269 from Abhay557/main](https://github.com/is-a-dev/register/commit/9ce17ae467d8bbb95ed7c8e8a160c7b73cfb0bf4) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64269 from Abhay557/main](https://github.com/doughmination/register/commit/9ce17ae467d8bbb95ed7c8e8a160c7b73cfb0bf4) in [doughmination/register](https://github.com/doughmination/register)
-- [Merge pull request #64309 from sherifuuu16-spec/main](https://github.com/is-a-dev/register/commit/7a56c4f0457756ab10204f94696b8359365e370d) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64309 from sherifuuu16-spec/main](https://github.com/doughmination/register/commit/7a56c4f0457756ab10204f94696b8359365e370d) in [doughmination/register](https://github.com/doughmination/register)
-- [Apply suggestion from @notamitgamer](https://github.com/is-a-dev/register/commit/d6beb6945ad1d8bc0586dc05d648da69cc4268b4) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64353 from Jayesh-27/patch-1](https://github.com/is-a-dev/register/commit/8620041a9cd55a5a40fddf19626103cb2698d45c) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64351 from Sha-330/main](https://github.com/is-a-dev/register/commit/8b6269d025c40f6b55c528ff50a0c4587c79e51a) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64350 from anjomel29-boop/main](https://github.com/is-a-dev/register/commit/3359c14663e21f2e21ee5db57897e4db1eba4aa0) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64348 from Dszae/dszae](https://github.com/is-a-dev/register/commit/e75536621c92846b9d7f2b776b247998e967e7fe) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64347 from abhiyadavj2006-del/add-agentx](https://github.com/is-a-dev/register/commit/ce49cec2138bdb108a290fcbde96a24c4f87a1af) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
