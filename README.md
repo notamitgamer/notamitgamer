@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #346 from kobenguyent/patch-1](https://github.com/wdhdev/free-for-life/commit/ec67c49ddb55e730aac53cb429c9948ba1d3ab47) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #345 from kecsystems/add-dmarcmetric](https://github.com/wdhdev/free-for-life/commit/4240462ae5f8304a2e173aae64d69f17e1619587) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #342 from rrishijain/add-digital-scholar-facebook-image-preview](https://github.com/wdhdev/free-for-life/commit/157e2f7ab697b1a8689650a82469346eb6f9cc41) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #340 from carrabre/add-mint-free-3d-models](https://github.com/wdhdev/free-for-life/commit/b25f651010af596b4062ddf7db68ecad5e56775e) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #336 from moonlitnayeem-p/fairvalid-directory-20261208](https://github.com/wdhdev/free-for-life/commit/66529e82fb1c55edba1bf8e8cf5123c72fcada56) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #64861 from angelojoe20/codex/refresh-angelojoe-verification-20261209](https://github.com/is-a-dev/register/commit/4e885ce4dfbe1fd6b35d632e2accdf7ddb59cb80) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64860 from Camillus584/main](https://github.com/is-a-dev/register/commit/63ccbbc1c6b752f75887cac4c4a6175282721e25) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64855 from Brunovski3/rename-brunoski-to-bsantos](https://github.com/is-a-dev/register/commit/ec86d5400416ffa71320a861af863f7673072fcb) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64853 from ahmed1221069/patch-2](https://github.com/is-a-dev/register/commit/99e84ddef77f7f379ef6b6f71cd59f92223212cb) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64851 from riddancegd/main](https://github.com/is-a-dev/register/commit/aa8d63da81079fd73103dcbdb9684ae697572f42) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
