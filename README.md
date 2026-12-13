@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64861 from angelojoe20/codex/refresh-angelojoe-verification-20261209](https://github.com/is-a-dev/register/commit/4e885ce4dfbe1fd6b35d632e2accdf7ddb59cb80) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64860 from Camillus584/main](https://github.com/is-a-dev/register/commit/63ccbbc1c6b752f75887cac4c4a6175282721e25) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64855 from Brunovski3/rename-brunoski-to-bsantos](https://github.com/is-a-dev/register/commit/ec86d5400416ffa71320a861af863f7673072fcb) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64853 from ahmed1221069/patch-2](https://github.com/is-a-dev/register/commit/99e84ddef77f7f379ef6b6f71cd59f92223212cb) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64851 from riddancegd/main](https://github.com/is-a-dev/register/commit/aa8d63da81079fd73103dcbdb9684ae697572f42) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #362 from 520hejiang/patch-1](https://github.com/wdhdev/free-for-life/commit/8d9dcb55120815b4ab93ab87f11fddf010bcca5a) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #361 from petz00711/main](https://github.com/wdhdev/free-for-life/commit/b2bad727efdb9c96cc0d9a99e26edea75db63d10) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #359 from BlueSkyID666/add-orkas-open-desktop](https://github.com/wdhdev/free-for-life/commit/9e08d18ab9ac379a40e06d87f1c82a8a1654f132) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #357 from santerotribe/codex/schema-price-check](https://github.com/wdhdev/free-for-life/commit/d501807a283ef1a020d499ad07709d99d2fe0d04) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #356 from founden-bot/add-snapapp-v2](https://github.com/wdhdev/free-for-life/commit/c45a6d1ff7e5be876d79bad0dfb3aa7544bf1c62) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 <!-- END_RECENT_COMMITS -->
 
 ---
