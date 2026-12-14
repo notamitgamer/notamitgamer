@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #362 from 520hejiang/patch-1](https://github.com/wdhdev/free-for-life/commit/8d9dcb55120815b4ab93ab87f11fddf010bcca5a) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #361 from petz00711/main](https://github.com/wdhdev/free-for-life/commit/b2bad727efdb9c96cc0d9a99e26edea75db63d10) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #359 from BlueSkyID666/add-orkas-open-desktop](https://github.com/wdhdev/free-for-life/commit/9e08d18ab9ac379a40e06d87f1c82a8a1654f132) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #357 from santerotribe/codex/schema-price-check](https://github.com/wdhdev/free-for-life/commit/d501807a283ef1a020d499ad07709d99d2fe0d04) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #356 from founden-bot/add-snapapp-v2](https://github.com/wdhdev/free-for-life/commit/c45a6d1ff7e5be876d79bad0dfb3aa7544bf1c62) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #64993 from archion11/main](https://github.com/is-a-dev/register/commit/c1ac0627fa88f55cc10fa5bf8e6c7cf852d779fd) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #1 from notamitgamer/amit-footer-mark](https://github.com/notamitgamer/is.amit.is-a.dev/commit/a1839da4a8953bc498ad3b8734ad5a5c5799992f) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
+- [Merge pull request #64990 from vsanchezarisa/main](https://github.com/is-a-dev/register/commit/2fb2256de408a97258bde289603bab9aeb072f93) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64986 from Ultimate32165/main](https://github.com/is-a-dev/register/commit/fcf9be0066ebc5b456f85217d2f13813227bf23e) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #64984 from dharmahulk/register-dharma-is-a-dev](https://github.com/is-a-dev/register/commit/d0d77cd38a258f2b6ae4da13dda494151bfad793) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
