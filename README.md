@@ -1,13 +1,7 @@
 <div align="center">
-
-```
- █████╗ ███╗   ███╗██╗████████╗ 
-██╔══██╗████╗ ████║██║╚══██╔══╝ 
-███████║██╔████╔██║██║   ██║    
-██╔══██║██║╚██╔╝██║██║   ██║    
-██║  ██║██║ ╚═╝ ██║██║   ██║    
-╚═╝  ╚═╝╚═╝     ╚═╝╚═╝   ╚═╝    
-```
+<br>
+<img src="https://raw.cdn.amit.is-a.dev/assets/signature.svg">
+<br><br><br>
 
 **CS Undergrad · Full Stack Developer (Maybe)**<br>
 **Reviewer at <a href="https://github.com/is-a-dev">is-a.dev</a> and <a href="https://github.com/free-domains">free-domains</a> organization** — *professional button-clicker*
@@ -26,18 +20,18 @@
 
 </div>
 
-- **My personal Git:** [git.amit.is-a.dev](https://git.amit.is-a.dev) *(much faster than github.com btw, and the funny thing is, it still uses GitHub in the background; it's just completely static)*. And here is the source if you want to see: [@notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
+- **My personal Git:** [git.amit.is-a.dev](https://git.amit.is-a.dev) *(much faster than github.com tbh, and the funny thing is, it still uses GitHub in the background; it's just completely static)*. And here is the source if you want to see: [@notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
   
 - **My cdn: [cdn.amit.is-a.dev](https://cdn.amit.is-a.dev)**, it doesn't look that good, but hey, if it works, it works. 
 ---
 
 ### About
 
-B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolkata**, currently in semester 2 and still googling things I "*learned*" in semester 1. I build tools, libraries, and web utilities — mostly things I wish existed, occasionally things nobody asked for.
+B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolkata**, currently in semester 3 and still googling things I "*learned*" in semester 1 and 2. I build tools, libraries, and web utilities — mostly things I wish existed, occasionally things nobody asked for.
 
-- 1st year · Semester 2 &nbsp;·&nbsp; *professional deadline-approacher*
-- Currently working on — **Sem 2 Prep** (a.k.a. panic)
-- Freelance — **Unavailable** *(see: Sem 2 Prep)*
+- 2nd year · Semester 3 &nbsp;·&nbsp; *professional deadline-approacher*
+- Currently working on — **Sem 3 Prep** (a.k.a. panic)
+- Freelance — **Unavailable** *(see: Sem 3 Prep)*
 - Status — probably debugging something that worked five minutes ago
 - [My website ↗](https://amit.is-a.dev) · [More about me ↗](https://amit.is-a.dev/about) · [Google Knowledge Graph ↗](https://www.google.com/search?kgmid=/g/11yzcqs5ff)
 
