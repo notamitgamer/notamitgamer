@@ -67,11 +67,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #64993 from archion11/main](https://github.com/is-a-dev/register/commit/c1ac0627fa88f55cc10fa5bf8e6c7cf852d779fd) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #1 from notamitgamer/amit-footer-mark](https://github.com/notamitgamer/is.amit.is-a.dev/commit/a1839da4a8953bc498ad3b8734ad5a5c5799992f) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
-- [Merge pull request #64990 from vsanchezarisa/main](https://github.com/is-a-dev/register/commit/2fb2256de408a97258bde289603bab9aeb072f93) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64986 from Ultimate32165/main](https://github.com/is-a-dev/register/commit/fcf9be0066ebc5b456f85217d2f13813227bf23e) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #64984 from dharmahulk/register-dharma-is-a-dev](https://github.com/is-a-dev/register/commit/d0d77cd38a258f2b6ae4da13dda494151bfad793) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #84 from notamitgamer/animate-footer-mark](https://github.com/notamitgamer/cdnV2/commit/8af9c13e0f193312571f89781284c2a53461f125) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #984 from PyMite6941/remove-owner-email](https://github.com/free-domains/is-a.bot/commit/4c1d51f80dff58b0a5cf011377cc3063ce7a4a37) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #980 from phonullphonull-cell/main](https://github.com/free-domains/is-a.bot/commit/5ed66d6583a0583735ef8af2202740506eb984d5) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #977 from barrybosssss/barrybosssss-patch-3](https://github.com/free-domains/is-a.bot/commit/d83d015588e4c906bd25c57dee4eed7f25be57d7) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #972 from ccreatesaserver-afk/main](https://github.com/free-domains/is-a.bot/commit/041016b6b8a34c920306fa3274aad95285bfe2aa) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
