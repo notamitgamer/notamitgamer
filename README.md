@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #84 from notamitgamer/animate-footer-mark](https://github.com/notamitgamer/cdnV2/commit/8af9c13e0f193312571f89781284c2a53461f125) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #984 from PyMite6941/remove-owner-email](https://github.com/free-domains/is-a.bot/commit/4c1d51f80dff58b0a5cf011377cc3063ce7a4a37) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #980 from phonullphonull-cell/main](https://github.com/free-domains/is-a.bot/commit/5ed66d6583a0583735ef8af2202740506eb984d5) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #977 from barrybosssss/barrybosssss-patch-3](https://github.com/free-domains/is-a.bot/commit/d83d015588e4c906bd25c57dee4eed7f25be57d7) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #972 from ccreatesaserver-afk/main](https://github.com/free-domains/is-a.bot/commit/041016b6b8a34c920306fa3274aad95285bfe2aa) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Fix footer structure and script inclusion](https://github.com/notamitgamer/is.amit.is-a.dev/commit/821a59447ca2dd8665cee09240323daa10b07c3f) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
+- [Add concurrency and deploy job to update.yml](https://github.com/notamitgamer/is.amit.is-a.dev/commit/ccb3f66c7c0f07fc54270c2e58baa11af107db25) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
+- [Update footer SVG and add signature script](https://github.com/notamitgamer/is.amit.is-a.dev/commit/1f3ff1da8f6f12dc50219b1d3eccf2d36f33fb30) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
+- [Update amit-mark.svg](https://github.com/notamitgamer/git-mirror/commit/abcaa79c4ef5f616616fe71eeecbb18e737f54ad) in [notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
+- [fixed the signature](https://github.com/notamitgamer/bsc/commit/321e5cdf4306ae21c2d7d2438722af5c180588bd) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
 <!-- END_RECENT_COMMITS -->
 
 ---
