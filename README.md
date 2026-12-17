@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
+- [Merge pull request #170 from notamitgamer/ui/render-docs-look](https://github.com/notamitgamer/bsc/commit/69feb7b4622c21c059a7a308c1d047877abf6a62) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
 - [Merge pull request #85 from notamitgamer/theme-and-thumbnails](https://github.com/notamitgamer/cdnV2/commit/eea8227cc3e1bcc2b07585730f0680830f5aee1e) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
 - [Fix footer structure and script inclusion](https://github.com/notamitgamer/is.amit.is-a.dev/commit/821a59447ca2dd8665cee09240323daa10b07c3f) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
 - [Add concurrency and deploy job to update.yml](https://github.com/notamitgamer/is.amit.is-a.dev/commit/ccb3f66c7c0f07fc54270c2e58baa11af107db25) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
 - [Update footer SVG and add signature script](https://github.com/notamitgamer/is.amit.is-a.dev/commit/1f3ff1da8f6f12dc50219b1d3eccf2d36f33fb30) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
-- [Update amit-mark.svg](https://github.com/notamitgamer/git-mirror/commit/abcaa79c4ef5f616616fe71eeecbb18e737f54ad) in [notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
 <!-- END_RECENT_COMMITS -->
 
 ---
