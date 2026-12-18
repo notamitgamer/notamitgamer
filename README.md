@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #170 from notamitgamer/ui/render-docs-look](https://github.com/notamitgamer/bsc/commit/69feb7b4622c21c059a7a308c1d047877abf6a62) in [notamitgamer/bsc](https://github.com/notamitgamer/bsc)
-- [Merge pull request #85 from notamitgamer/theme-and-thumbnails](https://github.com/notamitgamer/cdnV2/commit/eea8227cc3e1bcc2b07585730f0680830f5aee1e) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Fix footer structure and script inclusion](https://github.com/notamitgamer/is.amit.is-a.dev/commit/821a59447ca2dd8665cee09240323daa10b07c3f) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
-- [Add concurrency and deploy job to update.yml](https://github.com/notamitgamer/is.amit.is-a.dev/commit/ccb3f66c7c0f07fc54270c2e58baa11af107db25) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
-- [Update footer SVG and add signature script](https://github.com/notamitgamer/is.amit.is-a.dev/commit/1f3ff1da8f6f12dc50219b1d3eccf2d36f33fb30) in [notamitgamer/is.amit.is-a.dev](https://github.com/notamitgamer/is.amit.is-a.dev)
+- [Merge pull request #65552 from saintshanks/add-saadali-is-a-dev](https://github.com/is-a-dev/register/commit/a4f62f7b8441f2e3d699952d211929c5f9b6a3fa) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65551 from minedkibbles21/main](https://github.com/is-a-dev/register/commit/025e9baadaa6de44176a68f0a4be9e6bdc8523f4) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65546 from Mahm0udhazem/main](https://github.com/is-a-dev/register/commit/2e0189ca47a9e425818386e9899ca07538ff61fd) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65543 from Yousif5991-max/main](https://github.com/is-a-dev/register/commit/97cf8771d5aec13951d299fb8b5ee2cb1ac9ad06) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65542 from StarBoy013/main](https://github.com/is-a-dev/register/commit/7c0b89305588e1daca7f74f56870b6f6350cbc1a) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
