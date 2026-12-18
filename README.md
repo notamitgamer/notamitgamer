@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #65552 from saintshanks/add-saadali-is-a-dev](https://github.com/is-a-dev/register/commit/a4f62f7b8441f2e3d699952d211929c5f9b6a3fa) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65551 from minedkibbles21/main](https://github.com/is-a-dev/register/commit/025e9baadaa6de44176a68f0a4be9e6bdc8523f4) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65546 from Mahm0udhazem/main](https://github.com/is-a-dev/register/commit/2e0189ca47a9e425818386e9899ca07538ff61fd) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65543 from Yousif5991-max/main](https://github.com/is-a-dev/register/commit/97cf8771d5aec13951d299fb8b5ee2cb1ac9ad06) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65542 from StarBoy013/main](https://github.com/is-a-dev/register/commit/7c0b89305588e1daca7f74f56870b6f6350cbc1a) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65572 from Marceltov/Register-marcelbruckner](https://github.com/is-a-dev/register/commit/f6937815baae307762a410d8d5324ef0c9939050) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65571 from Todness/main](https://github.com/is-a-dev/register/commit/b71b620fb1427dc3055474137a2e8ed6b99800b7) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65569 from LUCANCAELUM/main](https://github.com/is-a-dev/register/commit/98b3699ce4f571c15e5da4e7e5a490c424fa4cec) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65568 from manikantaraavi/main](https://github.com/is-a-dev/register/commit/34688a9a71317dcdd8178f53e48c61078eb0e7bc) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65562 from Kishalll/main](https://github.com/is-a-dev/register/commit/b95cc0c430ccc6840050947d308bcc7e94a37e27) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
