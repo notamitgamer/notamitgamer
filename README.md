@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #65572 from Marceltov/Register-marcelbruckner](https://github.com/is-a-dev/register/commit/f6937815baae307762a410d8d5324ef0c9939050) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65571 from Todness/main](https://github.com/is-a-dev/register/commit/b71b620fb1427dc3055474137a2e8ed6b99800b7) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65569 from LUCANCAELUM/main](https://github.com/is-a-dev/register/commit/98b3699ce4f571c15e5da4e7e5a490c424fa4cec) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65568 from manikantaraavi/main](https://github.com/is-a-dev/register/commit/34688a9a71317dcdd8178f53e48c61078eb0e7bc) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65562 from Kishalll/main](https://github.com/is-a-dev/register/commit/b95cc0c430ccc6840050947d308bcc7e94a37e27) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #18 from notamitgamer/theme/sharp-dark](https://github.com/notamitgamer/git-mirror/commit/5c750e91e601b2e445f8bbe9f2ffc925b42b77a9) in [notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
+- [Merge pull request #1065 from Diegiwg/diegiwg-domain](https://github.com/free-domains/is-a.bot/commit/9b0e57788d13e6387605e3237386ebd44a96b390) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1064 from bitchballout/yoio-lang-subdomains](https://github.com/free-domains/is-a.bot/commit/c1ddb35fcd06a46f274db90bf838cc760d44f85e) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1062 from 2002111hhj/patch-1](https://github.com/free-domains/is-a.bot/commit/35e76159c4ab126a0ee1af393f16510864887c79) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1061 from ArjunwadkarAjay/patch-1](https://github.com/free-domains/is-a.bot/commit/b638dc021482d5f3c299d2f2d2870ed3dbaa4347) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
