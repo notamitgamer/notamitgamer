@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #65659 from adarsh0044321/zoho-mail-adarshsingh](https://github.com/is-a-dev/register/commit/2403204d3bb80dc731dfcef43c3de7748de99890) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65658 from Sanjoy0077/patch-1](https://github.com/is-a-dev/register/commit/9a157d50e4d43b4cbfeb5f20cb6743282d4a7ad6) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge branch 'main' into patch-1](https://github.com/is-a-dev/register/commit/d51bf891a0ffec701a480cbc34c3f3148c442fe8) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65702 from Sanjoy0077/patch-2](https://github.com/is-a-dev/register/commit/df7cce4cd877f2e9ca566273e0d6815ee27b80ed) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65657 from MalekBaouindi/vercel-verify-malekbaouindi-2](https://github.com/is-a-dev/register/commit/f96471e8457fcf212b0e8d778c34fb05583b5916) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65648 from uddinArsalan/main](https://github.com/is-a-dev/register/commit/c92590323811cc5861eb841c59520a64a6d39961) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65648 from uddinArsalan/main](https://github.com/Hadoken-io/portfolio/commit/c92590323811cc5861eb841c59520a64a6d39961) in [Hadoken-io/portfolio](https://github.com/Hadoken-io/portfolio)
+- [Merge pull request #65646 from k1ng440/main](https://github.com/is-a-dev/register/commit/ffb914f3c4af3033253a61cd854ea25a91457f4f) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65646 from k1ng440/main](https://github.com/Hadoken-io/portfolio/commit/ffb914f3c4af3033253a61cd854ea25a91457f4f) in [Hadoken-io/portfolio](https://github.com/Hadoken-io/portfolio)
+- [Merge pull request #65643 from grinco/everybody](https://github.com/is-a-dev/register/commit/b824e1f6e84a319f09b6be8902b004e46aed4e5c) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
