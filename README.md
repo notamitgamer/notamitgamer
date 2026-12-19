@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #92 from notamitgamer/fix/admin-login-flash](https://github.com/notamitgamer/cdnV2/commit/7339ca75e231c20a2120da31ced7e5141b817869) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #91 from notamitgamer/fix/admin-select-style](https://github.com/notamitgamer/cdnV2/commit/f4f1d9b432a4f0d42c56d494e7d6d40ddd469c4c) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #90 from notamitgamer/feat/admin-github-login](https://github.com/notamitgamer/cdnV2/commit/9462d37027a2553c0c0ed3efea37a63bda2523ce) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #89 from notamitgamer/ui/admin-only-actions](https://github.com/notamitgamer/cdnV2/commit/4a4246201f66439160801f05ba3b2f076d322a41) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
-- [Merge pull request #88 from notamitgamer/fix/admin-login-button](https://github.com/notamitgamer/cdnV2/commit/387d91caa49c0fe75124f5d85b8ff6a52f2cd543) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #65659 from adarsh0044321/zoho-mail-adarshsingh](https://github.com/is-a-dev/register/commit/2403204d3bb80dc731dfcef43c3de7748de99890) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65658 from Sanjoy0077/patch-1](https://github.com/is-a-dev/register/commit/9a157d50e4d43b4cbfeb5f20cb6743282d4a7ad6) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge branch 'main' into patch-1](https://github.com/is-a-dev/register/commit/d51bf891a0ffec701a480cbc34c3f3148c442fe8) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65702 from Sanjoy0077/patch-2](https://github.com/is-a-dev/register/commit/df7cce4cd877f2e9ca566273e0d6815ee27b80ed) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #65657 from MalekBaouindi/vercel-verify-malekbaouindi-2](https://github.com/is-a-dev/register/commit/f96471e8457fcf212b0e8d778c34fb05583b5916) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
