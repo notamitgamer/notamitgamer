@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #18 from notamitgamer/theme/sharp-dark](https://github.com/notamitgamer/git-mirror/commit/5c750e91e601b2e445f8bbe9f2ffc925b42b77a9) in [notamitgamer/git-mirror](https://github.com/notamitgamer/git-mirror)
-- [Merge pull request #1065 from Diegiwg/diegiwg-domain](https://github.com/free-domains/is-a.bot/commit/9b0e57788d13e6387605e3237386ebd44a96b390) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1064 from bitchballout/yoio-lang-subdomains](https://github.com/free-domains/is-a.bot/commit/c1ddb35fcd06a46f274db90bf838cc760d44f85e) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1062 from 2002111hhj/patch-1](https://github.com/free-domains/is-a.bot/commit/35e76159c4ab126a0ee1af393f16510864887c79) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1061 from ArjunwadkarAjay/patch-1](https://github.com/free-domains/is-a.bot/commit/b638dc021482d5f3c299d2f2d2870ed3dbaa4347) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #92 from notamitgamer/fix/admin-login-flash](https://github.com/notamitgamer/cdnV2/commit/7339ca75e231c20a2120da31ced7e5141b817869) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #91 from notamitgamer/fix/admin-select-style](https://github.com/notamitgamer/cdnV2/commit/f4f1d9b432a4f0d42c56d494e7d6d40ddd469c4c) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #90 from notamitgamer/feat/admin-github-login](https://github.com/notamitgamer/cdnV2/commit/9462d37027a2553c0c0ed3efea37a63bda2523ce) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #89 from notamitgamer/ui/admin-only-actions](https://github.com/notamitgamer/cdnV2/commit/4a4246201f66439160801f05ba3b2f076d322a41) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
+- [Merge pull request #88 from notamitgamer/fix/admin-login-button](https://github.com/notamitgamer/cdnV2/commit/387d91caa49c0fe75124f5d85b8ff6a52f2cd543) in [notamitgamer/cdnV2](https://github.com/notamitgamer/cdnV2)
 <!-- END_RECENT_COMMITS -->
 
 ---
