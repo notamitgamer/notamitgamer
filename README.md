@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #65648 from uddinArsalan/main](https://github.com/is-a-dev/register/commit/c92590323811cc5861eb841c59520a64a6d39961) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65648 from uddinArsalan/main](https://github.com/Hadoken-io/portfolio/commit/c92590323811cc5861eb841c59520a64a6d39961) in [Hadoken-io/portfolio](https://github.com/Hadoken-io/portfolio)
-- [Merge pull request #65646 from k1ng440/main](https://github.com/is-a-dev/register/commit/ffb914f3c4af3033253a61cd854ea25a91457f4f) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #65646 from k1ng440/main](https://github.com/Hadoken-io/portfolio/commit/ffb914f3c4af3033253a61cd854ea25a91457f4f) in [Hadoken-io/portfolio](https://github.com/Hadoken-io/portfolio)
-- [Merge pull request #65643 from grinco/everybody](https://github.com/is-a-dev/register/commit/b824e1f6e84a319f09b6be8902b004e46aed4e5c) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #367 from ukimsanov/add-hyperframes-studio](https://github.com/wdhdev/free-for-life/commit/384c568087f6554512d47f226b1450962b225d00) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #401 from wdhdev/revert-354-add-simafri](https://github.com/wdhdev/free-for-life/commit/58ffd1ed9fe5ea0f7a0b54b0e5e2d9cf5c9614fd) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Revert "Add Simafri to PaaS"](https://github.com/wdhdev/free-for-life/commit/0d4e5d5bd3a1bb4d4297a1a0cdfde2c2f84edd64) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #364 from staccDOTsol/feat/add-ftl-api](https://github.com/wdhdev/free-for-life/commit/4193744d7997aaf6c58b6efb7a73bde42ecf7ef9) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #354 from simon-vasconcelos-lee/add-simafri](https://github.com/wdhdev/free-for-life/commit/30d8649007cbb34d67b39736a551e1a841d111d9) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 <!-- END_RECENT_COMMITS -->
 
 ---
