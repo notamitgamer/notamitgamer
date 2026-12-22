@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #389 from ashwin31/add-onlinecompiler](https://github.com/wdhdev/free-for-life/commit/19f004c18ba39e1ec09b3df6d0cf7c4319146ea2) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #388 from fredabila/add-vidmoat](https://github.com/wdhdev/free-for-life/commit/2d41ecbe219b89e144f9121a94d009aed91227ea) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #387 from THANGHYPER/add-onyxcine-pdf](https://github.com/wdhdev/free-for-life/commit/20cd447ab3c7372a3ad2ba2e4333afa764cc16da) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #385 from poetsc/add-prismresume](https://github.com/wdhdev/free-for-life/commit/d20e5b8d9a415732d64399e60b9112a0bdd28487) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #384 from autohorsetoplab/add-autohorse](https://github.com/wdhdev/free-for-life/commit/69938caa4d72322449bc8dd799dab99b798abd1f) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #66510 from Dragons313/main](https://github.com/is-a-dev/register/commit/6de1bf66933a5b19f03d5845ef7dca435744dff4) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #66509 from soykhaler/patch-2](https://github.com/is-a-dev/register/commit/3feb4ca0906c0ee911d8993bbf9046db49848790) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #66497 from kimmyyyy1/main](https://github.com/is-a-dev/register/commit/becd12bc010727a31eb53db6854e7eca334db72b) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #66495 from Yangchengen-hub/patch-1](https://github.com/is-a-dev/register/commit/c94c9509276d0b70460ff5070a09a2865e9b83e0) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #66493 from Mamaniselvam-15/main](https://github.com/is-a-dev/register/commit/0587a4a4656a8bfc245b722f0394849771cb5b1b) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
