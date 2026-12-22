@@ -61,11 +61,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #66483 from salaheddine-h/main](https://github.com/is-a-dev/register/commit/6dac10085e2b3b1a6152e21aa145ca00b3c81288) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66481 from technology-ultra/main](https://github.com/is-a-dev/register/commit/e5aa683c6963f454795ffbeacb4a0437b11c0be0) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66480 from Adjureee/main](https://github.com/is-a-dev/register/commit/5267cc68bd49686bb589f77e52ef395328a7d0a1) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66475 from Xyrusaur/main](https://github.com/is-a-dev/register/commit/03553d590c8f37730a27866541be552b98b6ebb1) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66467 from AnriSaa/main](https://github.com/is-a-dev/register/commit/ad3566f2da09820d32457216c9dfdfd56a9e51b5) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #389 from ashwin31/add-onlinecompiler](https://github.com/wdhdev/free-for-life/commit/19f004c18ba39e1ec09b3df6d0cf7c4319146ea2) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #388 from fredabila/add-vidmoat](https://github.com/wdhdev/free-for-life/commit/2d41ecbe219b89e144f9121a94d009aed91227ea) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #387 from THANGHYPER/add-onyxcine-pdf](https://github.com/wdhdev/free-for-life/commit/20cd447ab3c7372a3ad2ba2e4333afa764cc16da) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #385 from poetsc/add-prismresume](https://github.com/wdhdev/free-for-life/commit/d20e5b8d9a415732d64399e60b9112a0bdd28487) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #384 from autohorsetoplab/add-autohorse](https://github.com/wdhdev/free-for-life/commit/69938caa4d72322449bc8dd799dab99b798abd1f) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 <!-- END_RECENT_COMMITS -->
 
 ---
