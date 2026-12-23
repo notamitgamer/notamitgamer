@@ -63,11 +63,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #66510 from Dragons313/main](https://github.com/is-a-dev/register/commit/6de1bf66933a5b19f03d5845ef7dca435744dff4) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66509 from soykhaler/patch-2](https://github.com/is-a-dev/register/commit/3feb4ca0906c0ee911d8993bbf9046db49848790) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66497 from kimmyyyy1/main](https://github.com/is-a-dev/register/commit/becd12bc010727a31eb53db6854e7eca334db72b) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66495 from Yangchengen-hub/patch-1](https://github.com/is-a-dev/register/commit/c94c9509276d0b70460ff5070a09a2865e9b83e0) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #66493 from Mamaniselvam-15/main](https://github.com/is-a-dev/register/commit/0587a4a4656a8bfc245b722f0394849771cb5b1b) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #1099 from mokashdapagar-pixel/main](https://github.com/free-domains/is-a.bot/commit/2003ebf779252207558b53385ffff86ebebb533b) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1096 from saha-likhon/nabbo](https://github.com/free-domains/is-a.bot/commit/09cfab2295e9ed109b7bd295b6aff935cf14d301) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1092 from iam-aniket/iam-aniket-patch-1](https://github.com/free-domains/is-a.bot/commit/e835caab9bef0c22e6ea155b8c5fb8caf1bfd2de) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1091 from YoungClaw/main](https://github.com/free-domains/is-a.bot/commit/fc6b41551da65ceed922b937b9f64a868040e877) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1089 from TaKi520/register-jacklab](https://github.com/free-domains/is-a.bot/commit/a7d5272a969d76b8c8f030a573012b01832fb11d) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
