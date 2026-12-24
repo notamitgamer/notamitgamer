@@ -63,11 +63,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #1099 from mokashdapagar-pixel/main](https://github.com/free-domains/is-a.bot/commit/2003ebf779252207558b53385ffff86ebebb533b) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1096 from saha-likhon/nabbo](https://github.com/free-domains/is-a.bot/commit/09cfab2295e9ed109b7bd295b6aff935cf14d301) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1092 from iam-aniket/iam-aniket-patch-1](https://github.com/free-domains/is-a.bot/commit/e835caab9bef0c22e6ea155b8c5fb8caf1bfd2de) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1091 from YoungClaw/main](https://github.com/free-domains/is-a.bot/commit/fc6b41551da65ceed922b937b9f64a868040e877) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1089 from TaKi520/register-jacklab](https://github.com/free-domains/is-a.bot/commit/a7d5272a969d76b8c8f030a573012b01832fb11d) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #67082 from KanavjeetS/patch-1](https://github.com/is-a-dev/register/commit/03aea5e1781378f315aebeaf6757c9a342b81899) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #67080 from yog1sm/add-home-yogesh-is-a-dev](https://github.com/is-a-dev/register/commit/80ee3ad824ad58199ae7337e8824fb95b9d7115d) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #67073 from Drappy-cat/main](https://github.com/is-a-dev/register/commit/fdd0fb9964da4bab2830687dc69b074508ca1886) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #67072 from JustStudio7/main](https://github.com/is-a-dev/register/commit/3badeaf075ee76918320bd7189816df8632458bb) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #67069 from WELVIA/duke-asio](https://github.com/is-a-dev/register/commit/85ab60dc5168de6e4f673e3696795c958ce7f19c) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
