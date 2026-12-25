@@ -63,11 +63,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
+- [Merge pull request #66920 from 23wl/patch-1](https://github.com/is-a-dev/register/commit/8730080c8fff242fd2a4060515db5fb1c15c5135) in [is-a-dev/register](https://github.com/is-a-dev/register)
 - [Merge pull request #67082 from KanavjeetS/patch-1](https://github.com/is-a-dev/register/commit/03aea5e1781378f315aebeaf6757c9a342b81899) in [is-a-dev/register](https://github.com/is-a-dev/register)
 - [Merge pull request #67082 from KanavjeetS/patch-1](https://github.com/suhanapatel24/domains-suhanapatel.json/commit/03aea5e1781378f315aebeaf6757c9a342b81899) in [suhanapatel24/domains-suhanapatel.json](https://github.com/suhanapatel24/domains-suhanapatel.json)
 - [Merge pull request #67080 from yog1sm/add-home-yogesh-is-a-dev](https://github.com/is-a-dev/register/commit/80ee3ad824ad58199ae7337e8824fb95b9d7115d) in [is-a-dev/register](https://github.com/is-a-dev/register)
 - [Merge pull request #67080 from yog1sm/add-home-yogesh-is-a-dev](https://github.com/suhanapatel24/domains-suhanapatel.json/commit/80ee3ad824ad58199ae7337e8824fb95b9d7115d) in [suhanapatel24/domains-suhanapatel.json](https://github.com/suhanapatel24/domains-suhanapatel.json)
-- [Merge pull request #67073 from Drappy-cat/main](https://github.com/is-a-dev/register/commit/fdd0fb9964da4bab2830687dc69b074508ca1886) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!-- END_RECENT_COMMITS -->
 
 ---
