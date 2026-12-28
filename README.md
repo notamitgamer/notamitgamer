@@ -63,11 +63,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
+- [Merge pull request #1100 from herbert-kara/add-nima](https://github.com/free-domains/is-a.bot/commit/911d3ddd10c1e4d3b449c0843014f8d2b1aec706) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1060 from linuslz/linuslz-icloud-mail](https://github.com/free-domains/is-a.bot/commit/99c5e9d5d44921346bf796c25da42b04611ed26f) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #392 from GeunwooH/add-korean-romanize](https://github.com/wdhdev/free-for-life/commit/4518f0af110eb2923f28978a089855d8c74ff195) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #386 from Aditya5556/patch-1](https://github.com/wdhdev/free-for-life/commit/deb98c0c2b4b65164c110563043e80ab6a4c9c45) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 - [Merge pull request #66920 from 23wl/patch-1](https://github.com/is-a-dev/register/commit/8730080c8fff242fd2a4060515db5fb1c15c5135) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #67082 from KanavjeetS/patch-1](https://github.com/is-a-dev/register/commit/03aea5e1781378f315aebeaf6757c9a342b81899) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #67082 from KanavjeetS/patch-1](https://github.com/suhanapatel24/domains-suhanapatel.json/commit/03aea5e1781378f315aebeaf6757c9a342b81899) in [suhanapatel24/domains-suhanapatel.json](https://github.com/suhanapatel24/domains-suhanapatel.json)
-- [Merge pull request #67080 from yog1sm/add-home-yogesh-is-a-dev](https://github.com/is-a-dev/register/commit/80ee3ad824ad58199ae7337e8824fb95b9d7115d) in [is-a-dev/register](https://github.com/is-a-dev/register)
-- [Merge pull request #67080 from yog1sm/add-home-yogesh-is-a-dev](https://github.com/suhanapatel24/domains-suhanapatel.json/commit/80ee3ad824ad58199ae7337e8824fb95b9d7115d) in [suhanapatel24/domains-suhanapatel.json](https://github.com/suhanapatel24/domains-suhanapatel.json)
 <!-- END_RECENT_COMMITS -->
 
 ---
