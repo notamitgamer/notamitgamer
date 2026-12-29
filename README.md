@@ -63,11 +63,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #1100 from herbert-kara/add-nima](https://github.com/free-domains/is-a.bot/commit/911d3ddd10c1e4d3b449c0843014f8d2b1aec706) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #1060 from linuslz/linuslz-icloud-mail](https://github.com/free-domains/is-a.bot/commit/99c5e9d5d44921346bf796c25da42b04611ed26f) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
-- [Merge pull request #392 from GeunwooH/add-korean-romanize](https://github.com/wdhdev/free-for-life/commit/4518f0af110eb2923f28978a089855d8c74ff195) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #386 from Aditya5556/patch-1](https://github.com/wdhdev/free-for-life/commit/deb98c0c2b4b65164c110563043e80ab6a4c9c45) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #66920 from 23wl/patch-1](https://github.com/is-a-dev/register/commit/8730080c8fff242fd2a4060515db5fb1c15c5135) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #1130 from saha-likhon/patch-1](https://github.com/free-domains/is-a.bot/commit/4d2006b43855b8097db51c3540669d8981cdbe0b) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1129 from laictkg/claim-sennoname](https://github.com/free-domains/is-a.bot/commit/03915513e1458d8c0dbfca21c205792975c56c46) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1125 from Ansari-Maaz/main](https://github.com/free-domains/is-a.bot/commit/ae8f8c5f76235f70000756561375d440a82fd961) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1122 from shubhransh-gupta/add-chaiya-domain](https://github.com/free-domains/is-a.bot/commit/b5bb6bad5b83e159f4f36b4a79a277e9eb9317a5) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
+- [Merge pull request #1121 from pinnamarajuharshith/add-vektor-is-a-bot](https://github.com/free-domains/is-a.bot/commit/be220cc2c8be4537a73fb267dcfbd64d11302de0) in [free-domains/is-a.bot](https://github.com/free-domains/is-a.bot)
 <!-- END_RECENT_COMMITS -->
 
 ---
