@@ -62,11 +62,11 @@ B.Sc. Hons Computer Science student at **Acharya Prafulla Chandra College, Kolka
 ### Recent Commits
 *(Or: what I was procrastinating on instead of Sem 2 Prep)*
 <!-- START_RECENT_COMMITS -->
-- [Merge pull request #397 from atriantafy/add-thumbsphoto](https://github.com/wdhdev/free-for-life/commit/b67dff0d15a2b0655267ead3e28dc517756adb3f) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #395 from ltrdurkinbusiness-oss/patch-1](https://github.com/wdhdev/free-for-life/commit/fc04c85c304e48b897ed2873cce87a548188aa68) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #394 from slavaolesik/add-netapi](https://github.com/wdhdev/free-for-life/commit/1e7f57573c317a8a2d27daf7d38b3f432b87b82b) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #393 from rahulbhadja/add-hookdeck-inspect](https://github.com/wdhdev/free-for-life/commit/92b3c51f7fe7177b40b6828759ff94b7a28ca286) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
-- [Merge pull request #68061 from youssefmoharm/main](https://github.com/is-a-dev/register/commit/a5fda5379cc9e7904e5abf2af64a80b16e4f42d3) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Update email link in README.md](https://github.com/notamitgamer/notamitgamer/commit/31814968e2ef17ab15ed16ffd0652c60aefd1d98) in [notamitgamer/notamitgamer](https://github.com/notamitgamer/notamitgamer)
+- [Merge pull request #67097 from Harshad-Sahu/main](https://github.com/is-a-dev/register/commit/d816b01390d84cb7a4047ae886cee783ee593fbc) in [is-a-dev/register](https://github.com/is-a-dev/register)
+- [Merge pull request #451 from arunmalavan/main](https://github.com/wdhdev/free-for-life/commit/8adb4ca280939becd698054c8e1d36bd9b29aa0c) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #444 from gusye1234/add-alook](https://github.com/wdhdev/free-for-life/commit/2fbd6661cf79ca1e6c5eb479ec73d7e8fe3bad94) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
+- [Merge pull request #442 from hufanexplore/add-print-size-calculator](https://github.com/wdhdev/free-for-life/commit/ad967c9f25aa3d36ce19314b2564696c60931530) in [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life)
 <!-- END_RECENT_COMMITS -->
 
 ---
